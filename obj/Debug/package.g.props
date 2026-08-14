@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <PackageJsonName Condition="$(PackageJsonName) == ''">tabletop-assistant</PackageJsonName>
+    <PackageJsonVersion Condition="$(PackageJsonVersion) == ''">1.0.0</PackageJsonVersion>
+    <PackageJsonDescription Condition="$(PackageJsonDescription) == ''">Инструмент для Мастеров настольных игр</PackageJsonDescription>
+    <PackageJsonAuthor Condition="$(PackageJsonAuthor) == ''">Velealn</PackageJsonAuthor>
+    <PackageJsonMain Condition="$(PackageJsonMain) == ''">main.js</PackageJsonMain>
+    <PackageJsonScriptsDev Condition="$(PackageJsonScriptsDev) == ''">vite</PackageJsonScriptsDev>
+    <PackageJsonScriptsBuild Condition="$(PackageJsonScriptsBuild) == ''">vite build</PackageJsonScriptsBuild>
+    <PackageJsonScriptsPreview Condition="$(PackageJsonScriptsPreview) == ''">vite preview</PackageJsonScriptsPreview>
+    <PackageJsonScriptsElectron Condition="$(PackageJsonScriptsElectron) == ''">electron .</PackageJsonScriptsElectron>
+    <PackageJsonScriptsDist Condition="$(PackageJsonScriptsDist) == ''">npm run build &amp;&amp; electron-builder</PackageJsonScriptsDist>
+    <PackageJsonBuildAppid Condition="$(PackageJsonBuildAppid) == ''">com.yourcompany.tabletopassistant</PackageJsonBuildAppid>
+    <PackageJsonBuildProductname Condition="$(PackageJsonBuildProductname) == ''">Tabletop Assistant</PackageJsonBuildProductname>
+    <PackageJsonBuildDirectoriesOutput Condition="$(PackageJsonBuildDirectoriesOutput) == ''">release</PackageJsonBuildDirectoriesOutput>
+    <PackageJsonBuildFiles Condition="$(PackageJsonBuildFiles) == ''">[
+  "dist/**/*",
+  "main.js",
+  "preload.js",
+  "!node_modules/**/*"
+]</PackageJsonBuildFiles>
+    <PackageJsonBuildWinTarget Condition="$(PackageJsonBuildWinTarget) == ''">portable</PackageJsonBuildWinTarget>
+    <PackageJsonBuildWinIcon Condition="$(PackageJsonBuildWinIcon) == ''">build/icon.ico</PackageJsonBuildWinIcon>
+    <PackageJsonBuildMacTarget Condition="$(PackageJsonBuildMacTarget) == ''">dmg</PackageJsonBuildMacTarget>
+    <PackageJsonBuildMacIcon Condition="$(PackageJsonBuildMacIcon) == ''">build/icon.icns</PackageJsonBuildMacIcon>
+    <PackageJsonBuildLinuxTarget Condition="$(PackageJsonBuildLinuxTarget) == ''">AppImage</PackageJsonBuildLinuxTarget>
+    <PackageJsonBuildLinuxIcon Condition="$(PackageJsonBuildLinuxIcon) == ''">build/icon.png</PackageJsonBuildLinuxIcon>
+    <PackageJsonBuildNsisOneclick Condition="$(PackageJsonBuildNsisOneclick) == ''">false</PackageJsonBuildNsisOneclick>
+    <PackageJsonBuildNsisAllowtochangeinstallationdirectory Condition="$(PackageJsonBuildNsisAllowtochangeinstallationdirectory) == ''">true</PackageJsonBuildNsisAllowtochangeinstallationdirectory>
+    <PackageJsonDevdependenciesVitejsPluginReact Condition="$(PackageJsonDevdependenciesVitejsPluginReact) == ''">^4.2.0</PackageJsonDevdependenciesVitejsPluginReact>
+    <PackageJsonDevdependenciesElectron Condition="$(PackageJsonDevdependenciesElectron) == ''">^28.0.0</PackageJsonDevdependenciesElectron>
+    <PackageJsonDevdependenciesElectronBuilder Condition="$(PackageJsonDevdependenciesElectronBuilder) == ''">^24.9.1</PackageJsonDevdependenciesElectronBuilder>
+    <PackageJsonDevdependenciesElectronUpdater Condition="$(PackageJsonDevdependenciesElectronUpdater) == ''">^6.8.9</PackageJsonDevdependenciesElectronUpdater>
+    <PackageJsonDevdependenciesVite Condition="$(PackageJsonDevdependenciesVite) == ''">^5.0.0</PackageJsonDevdependenciesVite>
+    <PackageJsonDependenciesEmotionReact Condition="$(PackageJsonDependenciesEmotionReact) == ''">^11.11.0</PackageJsonDependenciesEmotionReact>
+    <PackageJsonDependenciesEmotionStyled Condition="$(PackageJsonDependenciesEmotionStyled) == ''">^11.11.0</PackageJsonDependenciesEmotionStyled>
+    <PackageJsonDependenciesMuiIconsMaterial Condition="$(PackageJsonDependenciesMuiIconsMaterial) == ''">^5.15.0</PackageJsonDependenciesMuiIconsMaterial>
+    <PackageJsonDependenciesMuiMaterial Condition="$(PackageJsonDependenciesMuiMaterial) == ''">^5.15.0</PackageJsonDependenciesMuiMaterial>
+    <PackageJsonDependenciesKonva Condition="$(PackageJsonDependenciesKonva) == ''">^9.3.0</PackageJsonDependenciesKonva>
+    <PackageJsonDependenciesReact Condition="$(PackageJsonDependenciesReact) == ''">^18.2.0</PackageJsonDependenciesReact>
+    <PackageJsonDependenciesReactDom Condition="$(PackageJsonDependenciesReactDom) == ''">^18.2.0</PackageJsonDependenciesReactDom>
+    <PackageJsonDependenciesReactKonva Condition="$(PackageJsonDependenciesReactKonva) == ''">^18.2.10</PackageJsonDependenciesReactKonva>
+    <PackageJsonDependenciesZustand Condition="$(PackageJsonDependenciesZustand) == ''">^4.4.0</PackageJsonDependenciesZustand>
+  </PropertyGroup>
+</Project>
